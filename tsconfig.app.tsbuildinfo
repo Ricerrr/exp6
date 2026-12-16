@@ -1,0 +1,1 @@
+{"root":["./src/env.d.ts","./src/main.ts","./src/api/request.ts","./src/router/index.ts","./src/stores/demo.ts","./src/app.vue","./src/views/fanslist.vue","./src/views/login.vue","./src/views/securitydemo.vue","./src/views/userprofile.vue"],"version":"5.9.3"}
