@@ -4,5 +4,7 @@ services:
     runtime: node
     plan: free
     rootDir: .
-    buildCommand: echo "no build needed"
+    autoDeploy: true
+    buildCommand: npm install
     startCommand: node server/index.mjs
+    pullRequestPreviewsEnabled: false
